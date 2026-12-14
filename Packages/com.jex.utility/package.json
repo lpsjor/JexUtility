@@ -1,0 +1,32 @@
+{
+  "name": "com.jex.utility",
+  "version": "1.0.0",
+  "displayName": "JexUtility",
+  "description": "Lean, zero-UI-dependency Unity 6 infrastructure: logging, messaging (JexEventBus), app lifecycle, save, and scene management.",
+  "unity": "6000.0",
+  "license": "MIT",
+  "author": {
+    "name": "Jordy",
+    "url": "https://github.com/lpsjor"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/lpsjor/JexUtility.git",
+    "directory": "Packages/com.jex.utility"
+  },
+  "documentationUrl": "https://github.com/lpsjor/JexUtility/blob/main/Packages/com.jex.utility/README.md",
+  "changelogUrl": "https://github.com/lpsjor/JexUtility/blob/main/Packages/com.jex.utility/CHANGELOG.md",
+  "licensesUrl": "https://github.com/lpsjor/JexUtility/blob/main/Packages/com.jex.utility/LICENSE.md",
+  "keywords": [
+    "jex",
+    "utility",
+    "logging",
+    "save",
+    "messaging",
+    "eventbus",
+    "scene"
+  ],
+  "dependencies": {
+    "com.unity.nuget.newtonsoft-json": "3.2.2"
+  }
+}
